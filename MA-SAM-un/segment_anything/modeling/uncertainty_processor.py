@@ -107,7 +107,7 @@ class UncertaintyPredictor(nn.Module):
         image_embedding = image_embedding.detach()
         B, _, H, W = image_embedding.shape
 
-        global_uncertainty = 1 - global_uncertainty
+        # global_uncertainty = 1 - global_uncertainty
 
 
         pool = nn.AdaptiveAvgPool2d((H, W))
@@ -156,7 +156,7 @@ class UncertaintyFeatureExtractor(nn.Module):
 
     def forward(self, uncertainty: torch.Tensor) -> torch.Tensor:
 
-        uncertainty = 1 - uncertainty
+        # uncertainty = 1 - uncertainty
 
         uncertainty_embeddings = self.uncertainty_Conv(uncertainty)
         
