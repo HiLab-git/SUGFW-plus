@@ -175,4 +175,11 @@ The provided Promise12 command performs both model training and inference. Updat
   year={2025},
   organization={Springer}
 }
+
+@article{ma2026sugfw+,
+  title={SUGFW+: An Uncertainty-guided Feature Weighting Framework for Cold Start Active Adaptation of SAM in Medical Image Segmentation},
+  author={Ma, Xiaochuan and Zhu, Ning and Fu, Jia and Zhong, Lanfeng and Jiang, Hanyu and Song, Bin and Li, Kang and Wang, Guotai},
+  journal={arXiv preprint arXiv:2608.16110},
+  year={2026}
+}
 ```
